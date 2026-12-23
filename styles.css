@@ -4,7 +4,8 @@ body{
 }
 .fond {
     background: url("logo.jpg");
-    background-repeat: no-repeat;
+    background-position-x: 0%;
+    background-position-y: 0%;
     background-position: center;
     background-size: cover;
     min-height: 100vh;
