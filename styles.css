@@ -157,5 +157,12 @@ a.color:visited {
 
 a.color:hover,
 a.color:focus {
+    
   color: red; /* Optionnel : survol ou focus */
+}
+.bouton-suivant{
+    display: block;
+    text-align: center;
+    margin-top: 5em;
+    color: blue;
 }
