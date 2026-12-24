@@ -166,3 +166,9 @@ a.color:focus {
     margin-top: 5em;
     color: blue;
 }
+.bouton {
+    display: block;
+    padding: 10px 20px;
+    color: blue;
+    border-radius: 5px;
+}
